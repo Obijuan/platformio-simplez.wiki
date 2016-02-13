@@ -38,6 +38,12 @@ Size:   9 words
 Code: 7 words
 data: 2 words
 ========================= [SUCCESS] Took 0.31 seconds =========================
+$
+```
+
+* **Upload the bitstream into the FPGA**:
+```
+$ pio run --target upload
 ```
 
 # Authors
