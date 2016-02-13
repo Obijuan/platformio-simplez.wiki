@@ -1,7 +1,11 @@
+![](https://github.com/Obijuan/platformio-simplez/raw/master/doc/images/atom-simplez-grammar-example-1.png)
+
 # Introduction
 Support for the Simplez soft-processor in [PlatformIO](http://platformio.org)
 
 This is a **working repo** for testing and developing building scripts, boards and platforms definition. When they are ready, they will be pull-requested to the PlatformIO main project
+
+![](https://github.com/Obijuan/platformio-simplez/raw/master/doc/images/simplez-leds_on-asm-1.png)
 
 # Installation
 
