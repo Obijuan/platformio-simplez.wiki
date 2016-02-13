@@ -7,6 +7,20 @@ This is a **working repo** for testing and developing building scripts, boards a
 
 * **Install Platformio + FPGA**: [Follow these instructions](https://github.com/bqlabs/Platformio-FPGA/wiki/Platformio-FPGA-wiki-home)
 
+* **Clone the platformio-simplez repo** and enter into the platformio-simplez folder
+
+    ```bash
+$ git clone https://github.com/Obijuan/platformio-simplez.git
+$ cd platformio-simplez/
+    ```
+
+* **Install platformio-simplez**:
+```bash
+$ scons install
+```
+
+* 
+
 # Authors
 * Juan González (Obijuan)  
 
