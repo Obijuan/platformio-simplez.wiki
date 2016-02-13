@@ -20,6 +20,11 @@ $ scons install
 $ pio platforms install simplez
 ```
 
+* **Install the simplez toolchain**:
+```
+$ pip3 install toolchain-simplez
+```
+
 * **Test the hello world program**:
 ```bash
 $ cd examples/simplez/simplez-blink
