@@ -17,6 +17,7 @@ $ cd platformio-simplez/
 * **Install platformio-simplez**:
 ```bash
 $ scons install
+$ pio platforms install simplez
 ```
 
 * 
