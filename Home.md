@@ -20,7 +20,24 @@ $ scons install
 $ pio platforms install simplez
 ```
 
-* 
+* **Test the hello world program**:
+```bash
+$ cd examples/simplez/simplez-blink
+$ pio run
+[Sat Feb 13 09:31:10 2016] Processing icestick-simplez (platform: simplez, board: icestick-simplez, framework: simplez-fw)
+--------------------------------------------------------------------------------
+sasm src/blink.asm -o src/blink.list
+Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated
+
+File: src/blink.list
+Size:   9 words
+Code: 7 words
+data: 2 words
+========================= [SUCCESS] Took 0.31 seconds =========================
+```
 
 # Authors
 * Juan González (Obijuan)  
