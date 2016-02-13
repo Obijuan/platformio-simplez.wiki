@@ -5,7 +5,7 @@ This is a **working repo** for testing and developing building scripts, boards a
 
 # Installation
 
-* [Install Platformio + FPGA: Follow these instructions](https://github.com/bqlabs/Platformio-FPGA/wiki/Platformio-FPGA-wiki-home)
+* **Install Platformio + FPGA**: [Follow these instructions](https://github.com/bqlabs/Platformio-FPGA/wiki/Platformio-FPGA-wiki-home)
 
 # Authors
 * Juan González (Obijuan)  
