@@ -24,8 +24,9 @@ $ pio platforms install simplez
 ```bash
 $ cd examples/simplez/simplez-blink
 $ pio run
-[Sat Feb 13 09:31:10 2016] Processing icestick-simplez (platform: simplez, board: icestick-simplez, framework: simplez-fw)
---------------------------------------------------------------------------------
+[Sat Feb 13 09:31:10 2016] Processing icestick-simplez 
+(platform: simplez, board: icestick-simplez, framework: simplez-fw)
+-------------------------------------------------------------------------------
 sasm src/blink.asm -o src/blink.list
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
