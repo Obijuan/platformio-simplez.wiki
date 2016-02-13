@@ -51,6 +51,11 @@ $
 $ pio run --target upload
 ```
 
+# Simplez syntax Highlighting in Atom
+
+Install Atom and the package simplez-asm. [Follow these instructions](https://github.com/Obijuan/simplez-grammar)
+
+
 # Authors
 * Juan González (Obijuan)  
 
